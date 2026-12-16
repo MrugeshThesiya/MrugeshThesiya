@@ -49,7 +49,7 @@ I took PDEU's management portal from a first requirements conversation to produc
 | Web | React.js, Next.js, Node.js, Express.js, Astro, Tailwind CSS, REST APIs |
 | Data and Auth | PostgreSQL, Appwrite (self-hosted), MySQL, LDAP, role-based access control |
 | Infrastructure | Docker, Nginx, PM2, Git, pnpm, Turborepo, Linux servers, AWS, DigitalOcean |
-| AI-Assisted Development | Claude Code and other coding agents, context engineering, agent security (Landlock, seccomp) |
+| AI-Assisted Development | Claude Code, Codex, OpenCode, context engineering, agent security (Landlock, seccomp) |
 
 ## Education
 
