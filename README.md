@@ -1,64 +1,64 @@
 # Hi, I'm Mrugesh 👋
 
-Full-stack engineer who ships products real people depend on.
+Full-stack engineer who takes ownership, builds end to end, and picks up new tools quickly. Looking for a hands-on engineering intern / early builder role in Bangalore. Available immediately for internship, full-time from June 2027.
 
-I took PDEU's management portal from a first requirements conversation to production, where it now serves **450+ students and 40+ faculty**. I own the whole loop: talking to users, building, deploying, and supporting. I'm also building **Vajra**, an open-source security tool for AI coding agents, and I work daily with those agents to ship faster.
+I took PDEU's management portal from a first requirements conversation to production, where it serves **450+ students and 40+ faculty**. I also shipped **Vajra**, an open-source security layer that confines AI coding agents to one project folder.
 
 ## Projects
 
-**PDEU Management Portal** — [portal.pdpu.ac.in](https://portal.pdpu.ac.in) · *In production*
-`TypeScript` `React` `Node.js` `Express` `Appwrite` `LDAP` `Docker` · May 2024 – Present
-
-- Own the portal end to end, from requirements to deployment and support: one product for industrial training and for minor, major, and comprehensive projects, used by **450+ students and 40+ faculty**.
-- Replaced manual submission and tracking with one workflow: team and mentor allocation, submissions with deadlines, evaluation and grading, training applications, document uploads, and status reports.
-- Ran requirements gathering, demos, and feedback rounds directly with faculty, administrators, and students; triage their bug reports and feature requests and ship the fixes.
-- Integrated sign-in with the campus LDAP directory by working with the university IT department, and built role-based access for SuperAdmin, faculty, and mentors.
-- Rebuilt the original Next.js app on React and Node.js in a pnpm and Turborepo monorepo, with self-hosted Appwrite for auth, database, and storage; containerized with Docker and deployed on the university's own server.
-
-**[Vajra](https://github.com/codekalakaars/vajra)** — Sandbox for AI Coding Agents · *Open source, Apache 2.0*
+**[Vajra](https://github.com/codekalakaars/vajra)** — Security Layer for AI Coding Agents ([vajra.sh](https://vajra.sh)) · *Shipped v0.0.1, Apache 2.0* · Dec 2026
 `Rust` `TypeScript` `napi-rs` `pnpm` `Turborepo`
 
-- Building an open-source sandbox that confines AI CLI agents (Claude Code, Codex, OpenCode) to a single project, so they can work on code without reaching secrets elsewhere on the machine.
-- Wrote the native core in Rust, exposed to Node through napi-rs, enforcing filesystem confinement with Landlock on Linux and Seatbelt on macOS.
-- Hides `.env` files from file listings and automatically redacts secret values in agent output.
-- Shipped a CLI for multi-agent task execution with developer, master, and worker roles and per-file permissions, across five packages in one monorepo.
+- Shipped an open-source security layer that confines CLI coding agents (Claude Code, OpenCode, Codex) to one project folder on Linux, so they can work on code without reaching secrets elsewhere on the machine.
+- Wrote the native core in Rust and exposed it to Node through napi-rs. Isolation is layered: a bubblewrap filesystem view, Landlock file rules, a seccomp syscall filter, and a network namespace restricted to an allowlist of hosts.
+- Added secret protection: detected secrets are hidden by default, individual paths can be hidden per project, and the environment passed to agents is filtered.
 
-**Open Elective Choice Filling System** — PDEU
-`Go` `React` `REST APIs` `Docker`
+**PDEU Management Portal** — [portal.pdpu.ac.in](https://portal.pdpu.ac.in) · *In production* · May 2024 – Nov 2026
+`TypeScript` `React` `Node.js` `Express` `Appwrite` `LDAP` `Docker` `pnpm` `Turborepo`
 
-- Designed and built a Go backend that collects open elective choices from every student of a PDEU school in one pass, run department by department, with a React front end for students and coordinators.
-- Built the REST API in Go with request validation, so each student can submit only electives offered to their department and cannot submit duplicate or conflicting choices.
-- Handled many students submitting at the same time with Go's concurrency primitives and safe writes, so choices are never lost or overwritten during a filling window.
-- Built coordinator controls to configure electives, seat limits, and filling windows per department, and to export the collected choices for allocation.
-- Secured the API with authenticated access and role checks, and containerized the service with Docker for deployment.
+- Owned the portal end to end, from requirements to deployment and support. One product covers industrial training and minor, major, and comprehensive projects for **450+ students and 40+ faculty**.
+- Replaced manual submission and tracking with a single workflow: team and mentor allocation, deadline-based submissions, evaluation and grading, training applications, document uploads, and status reports.
+- Worked directly with faculty, administrators, and students through requirements, demos, and feedback rounds; triaged their bug reports and feature requests and shipped the fixes.
+- Integrated campus LDAP sign-in with university IT and built role-based access for SuperAdmin, faculty, and mentors.
+- Rebuilt the original Next.js app on React and Node.js in a pnpm and Turborepo monorepo, with self-hosted Appwrite for auth, database, and storage. Containerized with Docker and deployed on the university's own server.
+
+**Open Elective Choice Filling System** — PDEU · May 2026 – Nov 2026
+`Go` `React` `PostgreSQL` `REST APIs` `Docker`
+
+- Designed and built a Go backend and React frontend that collect open elective choices and support allocation for **1,500+ students** across a PDEU school, department by department.
+- Built the REST API with request validation, so students can only pick electives offered to their department, with no duplicate or conflicting choices.
+- Handled concurrent submissions from 1,500+ live students using PostgreSQL's built-in locking, so choices are never lost or overwritten during filling windows.
+- Built coordinator controls to configure electives, seat limits, and filling windows per department, and to export choices for allocation. Secured the API with authentication and role checks, and containerized it with Docker.
 
 ## Experience
 
-**Web Development Committee, PDEU** — Gandhinagar, India · *Committee Lead* · July 2024 – Present
+**Web Development Committee, PDEU** — Gandhinagar, India · *Committee Lead* · July 2024 – Nov 2026
 
-- Lead a team of student developers building production software for the university under faculty mentorship.
-- Teach a weekly engineering session to **60+ students** on AI coding agents and context engineering, learning with AI, and backend architecture, authentication, databases, and infrastructure.
-- Write and publish the session guides at [wdc-guides.pages.dev](https://wdc-guides.pages.dev/guides/).
+- Led a team of 4-5 student developers who built and maintained the PDEU Management Portal in production, under faculty mentorship.
+- Taught a weekly engineering session to **60+ students** on AI coding agents, context engineering, and learning with AI, plus backend architecture, authentication, databases, and infrastructure.
 
-**Pandit Deendayal Energy University (PDEU)** — Gandhinagar, India · *Tech Intern* · May 2024 – July 2024
+**Pandit Deendayal Energy University (PDEU)** — Hybrid · *Tech Intern* · May 2024 – July 2024
 
-- Scoped and built the first version of the project submission portal with faculty stakeholders in Next.js and Appwrite; it grew into the production portal above.
+- Scoped requirements with faculty stakeholders and built v1 of the PDEU project submission portal in Next.js and Appwrite, laying the groundwork for the production portal above.
 
 ## Skills
 
 | Area | Tools |
 | --- | --- |
-| Languages | TypeScript, JavaScript, Go, Python, Java |
+| Languages | TypeScript, JavaScript, Rust, Go, Java |
 | Web | React.js, Next.js, Node.js, Express.js, Astro, Tailwind CSS, REST APIs |
-| Data and Auth | Appwrite (self-hosted), MySQL, MongoDB, LDAP, role-based access control |
-| Infrastructure | Docker, Nginx, PM2, Git, Linux servers, AWS, DigitalOcean |
-| AI-Assisted Development | Claude Code and other coding agents, context engineering, agent sandboxing |
-| Working with Users | Requirements gathering, stakeholder demos, user support, technical teaching and writing |
+| Data and Auth | PostgreSQL, Appwrite (self-hosted), MySQL, LDAP, role-based access control |
+| Infrastructure | Docker, Nginx, PM2, Git, pnpm, Turborepo, Linux servers, AWS, DigitalOcean |
+| AI-Assisted Development | Claude Code and other coding agents, context engineering, agent security (Landlock, seccomp) |
 
 ## Education
 
 **B.Tech. Computer Science and Engineering** — Pandit Deendayal Energy University (PDEU), Gandhinagar, India
-CGPA: 9.44 · July 2023 – Present
+CGPA: 9.44/10 · July 2023 – June 2027 (expected)
+
+## Resume
+
+[LaTeX source](resume/mrugesh_resume.tex) · [PDF](resume/mrugesh_resume.pdf)
 
 ## Get in Touch
 
