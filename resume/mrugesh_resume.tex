@@ -1,0 +1,153 @@
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[pdftex]{hyperref}
+\usepackage{fancyhdr}
+
+% Make the PDF text selectable and searchable for applicant tracking systems
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.530in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.45in}
+\addtolength{\textheight}{1in}
+
+\urlstyle{rm}
+\hypersetup{
+  hidelinks,
+  pdftitle={Mrugesh Thesiya - Resume},
+  pdfauthor={Mrugesh Thesiya}
+}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-8pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item\small{\textbf{#1}{: #2 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheadingFull}[4]{
+  \vspace{-1pt}\item
+    \textbf{#1}\hfill #2\\
+    \textit{#3}\hfill \textit{#4}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-3pt}}
+
+\renewcommand{\labelitemi}{\textbullet}
+\renewcommand{\labelitemii}{\textbullet}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=1pt,topsep=3pt]\small}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-3pt}}
+
+%-----------------------------
+\begin{document}
+
+%---------- HEADER ----------
+\begin{center}
+    \vspace*{-14pt}
+    {\fontsize{32}{36}\selectfont \textbf{Mrugesh Thesiya}}\\[5pt]
+    {\normalsize \textbf{Looking for:} hands-on engineering intern / early builder role}\\[1pt]
+    {\normalsize Available immediately for internship | Full-time from June 2027}\\[5pt]
+    {\small
+    \textbf{Bangalore} | \textbf{\href{tel:+917567164025}{+91-7567164025}} | \textbf{\href{mailto:thesiyamrugesh@gmail.com}{thesiyamrugesh@gmail.com}} | \textbf{\href{https://www.linkedin.com/in/mrugeshthesiya/}{LinkedIn}} | \textbf{\href{https://github.com/MrugeshThesiya}{GitHub}} | \textbf{\href{https://mrugesh.pages.dev/}{Portfolio}}
+    }
+\end{center}
+
+%-----------SUMMARY-------------------
+\small{Full-stack engineer who takes ownership, builds end to end, and picks up new tools quickly. Shipped Vajra, an open-source security layer that confines AI coding agents to one project folder. Also built PDEU's management portal, taking it from a first requirements conversation to production, where it serves 450+ students and 40+ faculty.}
+
+%-----------PROJECTS-------------------
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeSubheadingFull{\href{https://vajra.sh}{Vajra -- Security Layer for AI Coding Agents} (\href{https://vajra.sh}{vajra.sh})}{Shipped v0.0.1, Apache 2.0}
+      {Rust, TypeScript, napi-rs, pnpm, Turborepo}{\href{https://github.com/codekalakaars/vajra}{github.com/codekalakaars/vajra} | Dec 2026}
+      \resumeItemListStart
+        \item Shipped an open-source security layer that confines CLI coding agents (Claude Code, OpenCode, Codex) to one project folder on Linux, so they can work on code without reaching secrets elsewhere on the machine.
+        \item Wrote the native core in Rust and exposed it to Node through napi-rs. Isolation is layered: a bubblewrap filesystem view, Landlock file rules, a seccomp syscall filter, and a network namespace restricted to an allowlist of hosts.
+        \item Added secret protection: detected secrets are hidden by default, individual paths can be hidden per project, and the environment passed to agents is filtered.
+      \resumeItemListEnd
+
+    \resumeSubheadingFull{\href{https://portal.pdpu.ac.in}{PDEU Management Portal} (portal.pdpu.ac.in)}{In production}
+      {TypeScript, React, Node.js, Express, Appwrite, LDAP, Docker, pnpm, Turborepo}{May 2024 -- Nov 2026}
+      \resumeItemListStart
+        \item Owned the portal end to end, from requirements to deployment and support. One product covers industrial training and minor, major, and comprehensive projects for \textbf{450+ students and 40+ faculty}.
+        \item Replaced manual submission and tracking with a single workflow: team and mentor allocation, deadline-based submissions, evaluation and grading, training applications, document uploads, and status reports.
+        \item Worked directly with faculty, administrators, and students through requirements, demos, and feedback rounds; triaged their bug reports and feature requests and shipped the fixes.
+        \item Integrated campus LDAP sign-in with university IT and built role-based access for SuperAdmin, faculty, and mentors.
+        \item Rebuilt the original Next.js app on React and Node.js in a pnpm and Turborepo monorepo, with self-hosted Appwrite for auth, database, and storage. Containerized with Docker and deployed on the university's own server.
+      \resumeItemListEnd
+
+    \resumeSubheadingFull{Open Elective Choice Filling System}{PDEU}
+      {Go, React, PostgreSQL, REST APIs, Docker}{May 2026 -- Nov 2026}
+      \resumeItemListStart
+        \item Designed and built a Go backend and React frontend that collect open elective choices and support allocation for \textbf{1,500+ students} across a PDEU school, department by department.
+        \item Built the REST API with request validation, so students can only pick electives offered to their department, with no duplicate or conflicting choices.
+        \item Handled concurrent submissions from 1,500+ live students using PostgreSQL's built-in locking, so choices are never lost or overwritten during filling windows.
+        \item Built coordinator controls to configure electives, seat limits, and filling windows per department, and to export choices for allocation. Secured the API with authentication and role checks, and containerized it with Docker.
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-------------------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheadingFull{Web Development Committee, PDEU}{Gandhinagar, India}
+      {Committee Lead}{July 2024 -- Nov 2026}
+      \resumeItemListStart
+        \item Led a team of 4-5 student developers who built and maintained the PDEU Management Portal in production, under faculty mentorship.
+        \item Taught a weekly engineering session to \textbf{60+ students} on AI coding agents, context engineering, and learning with AI, plus backend architecture, authentication, databases, and infrastructure.
+      \resumeItemListEnd
+
+    \resumeSubheadingFull{Pandit Deendayal Energy University (PDEU)}{Hybrid}
+      {Tech Intern}{May 2024 -- July 2024}
+      \resumeItemListStart
+        \item Scoped requirements with faculty stakeholders and built v1 of the PDEU project submission portal in Next.js and Appwrite, laying the groundwork for the production portal above.
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------------
+\section{Skills}
+  \resumeSubHeadingListStart
+    \resumeSubItem{Languages}{TypeScript, JavaScript, Rust, Go, Java}
+    \resumeSubItem{Web}{React.js, Next.js, Node.js, Express.js, Astro, Tailwind CSS, REST APIs}
+    \resumeSubItem{Data and Auth}{PostgreSQL, Appwrite (self-hosted), MySQL, LDAP, role-based access control}
+    \resumeSubItem{Infrastructure}{Docker, Nginx, PM2, Git, pnpm, Turborepo, Linux servers, AWS, DigitalOcean}
+    \resumeSubItem{AI-Assisted Development}{Claude Code and other coding agents, context engineering, agent security (Landlock, seccomp)}
+  \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheadingFull
+      {\href{https://pdeu.ac.in/}{Pandit Deendayal Energy University (PDEU)}}{Gandhinagar, India}
+      {B.Tech. Computer Science and Engineering; CGPA: 9.44/10}{July 2023 -- June 2027 (expected)}
+  \resumeSubHeadingListEnd
+
+\end{document}
