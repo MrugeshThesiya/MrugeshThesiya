@@ -2,7 +2,7 @@
 
 Full-stack engineer who takes ownership, builds end to end, and picks up new tools quickly. Looking for a hands-on engineering intern / early builder role in Bangalore. Available immediately for internship, full-time from June 2027.
 
-I took PDEU's management portal from a first requirements conversation to production, where it serves **450+ students and 40+ faculty**. I also shipped **Vajra**, an open-source security layer that confines AI coding agents to one project folder.
+I took PDEU's management portal from a first requirements conversation to production, where it served **450+ students and 40+ faculty**. I also shipped **Vajra**, an open-source security layer that confines AI coding agents to one project folder.
 
 ## Projects
 
@@ -13,10 +13,10 @@ I took PDEU's management portal from a first requirements conversation to produc
 - Wrote the native core in Rust and exposed it to Node through napi-rs. Isolation is kernel-enforced and layered: a bubblewrap filesystem view, Landlock file rules, a seccomp syscall filter, and a private network that reaches only allowlisted hosts.
 - Made the defaults safe: project files are read-only, detected secrets are hidden, and environment variables are filtered. It refuses to start rather than run a weaker sandbox.
 
-**PDEU Management Portal** — [portal.pdpu.ac.in](https://portal.pdpu.ac.in) · *In production* · May 2024 – Nov 2026
+**PDEU Management Portal** — *Used in production, 2024 – 2026* · May 2024 – Nov 2026
 `TypeScript` `React` `Node.js` `Express` `Appwrite` `LDAP` `Docker` `pnpm` `Turborepo`
 
-- Owned the portal end to end, from requirements to deployment and support. One product covers industrial training and minor, major, and comprehensive projects for **450+ students and 40+ faculty**.
+- Owned the portal end to end, from requirements to deployment and support. One product covered industrial training and minor, major, and comprehensive projects for **450+ students and 40+ faculty**.
 - Replaced manual submission and tracking with a single workflow: team and mentor allocation, deadline-based submissions, evaluation and grading, training applications, document uploads, and status reports.
 - Worked directly with faculty, administrators, and students through requirements, demos, and feedback rounds; triaged their bug reports and feature requests and shipped the fixes.
 - Integrated campus LDAP sign-in with university IT and built role-based access for SuperAdmin, faculty, and mentors.
