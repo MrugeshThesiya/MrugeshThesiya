@@ -6,7 +6,7 @@ I took PDEU's management portal from a first requirements conversation to produc
 
 ## Projects
 
-**[Vajra](https://github.com/codekalakaars/vajra)** — Security Layer for AI Coding Agents ([vajra.sh](https://vajra.sh)) · *Shipped v0.0.1, Apache 2.0* · Dec 2026
+**[Vajra](https://github.com/codekalakaars/vajra)** — Security Layer for AI Coding Agents ([vajra.sh](https://vajra.sh)) · *Open source, Apache 2.0* · June 2026 – Present
 `Rust` `TypeScript` `napi-rs` `pnpm` `Turborepo`
 
 - Shipped an open-source security layer that confines CLI coding agents (Claude Code, OpenCode, Codex) to one project folder on Linux, so they can work on code without reaching secrets elsewhere on the machine.

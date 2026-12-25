@@ -87,12 +87,12 @@
 %-----------PROJECTS-------------------
 \section{Projects}
   \resumeSubHeadingListStart
-    \resumeSubheadingFull{\href{https://vajra.sh}{Vajra -- Security Layer for AI Coding Agents} (\href{https://vajra.sh}{vajra.sh})}{Shipped v0.0.1, Apache 2.0}
-      {Rust, TypeScript, napi-rs, pnpm, Turborepo}{\href{https://github.com/codekalakaars/vajra}{github.com/codekalakaars/vajra} | Dec 2026}
+    \resumeSubheadingFull{\href{https://vajra.sh}{Vajra -- Security Layer for AI Coding Agents} (\href{https://vajra.sh}{vajra.sh})}{Open source, Apache 2.0}
+      {Rust, TypeScript, napi-rs, pnpm, Turborepo}{\href{https://github.com/codekalakaars/vajra}{github.com/codekalakaars/vajra} | June 2026 -- Present}
       \resumeItemListStart
-        \item Shipped an open-source security layer that confines CLI coding agents (Claude Code, OpenCode, Codex) to one project folder on Linux, so they can work on code without reaching secrets elsewhere on the machine.
-        \item Wrote the native core in Rust and exposed it to Node through napi-rs. Isolation is layered: a bubblewrap filesystem view, Landlock file rules, a seccomp syscall filter, and a network namespace restricted to an allowlist of hosts.
-        \item Added secret protection: detected secrets are hidden by default, individual paths can be hidden per project, and the environment passed to agents is filtered.
+        \item Built an open-source sandbox that confines CLI coding agents such as Claude Code, Codex, and OpenCode to one project folder on Linux, so they can work on code without reaching SSH keys, cloud credentials, or other projects.
+        \item Wrote the native core in Rust and exposed it to Node through napi-rs. Isolation is kernel-enforced and layered: a bubblewrap filesystem view, Landlock file rules, a seccomp syscall filter, and a private network that reaches only allowlisted hosts.
+        \item Made the defaults safe: project files are read-only, detected secrets are hidden, and environment variables are filtered. It refuses to start rather than run a weaker sandbox.
       \resumeItemListEnd
 
     \resumeSubheadingFull{\href{https://portal.pdpu.ac.in}{PDEU Management Portal} (portal.pdpu.ac.in)}{In production}
